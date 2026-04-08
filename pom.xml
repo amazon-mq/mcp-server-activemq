@@ -15,7 +15,7 @@
 	<description>MCP server for Amazon Active MQ</description>
 
 	<properties>
-		<my.activemq.version>5.18.7</my.activemq.version>
+		<my.activemq.version>5.19.3</my.activemq.version>
 	</properties>
 
 	<dependencyManagement>
